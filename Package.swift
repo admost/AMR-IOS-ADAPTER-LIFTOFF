@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/admost/AMR-IOS-SDK.git", from: "1.5.84"),
-        .package(url: "https://github.com/Vungle/VungleAdsSDK-SwiftPackageManager.git", .exact("7.7.8"))
+        .package(url: "https://github.com/Vungle/VungleAdsSDK-SwiftPackageManager.git", .exact("7.8.0"))
     ],
     targets: [
         .target(
@@ -32,8 +32,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AMRAdapterLiftoffLib",
-            url: "https://github.com/admost/AMR-IOS-ADAPTER-LIFTOFF/releases/download/7.7.8/AMRAdapterVungle.xcframework.zip",
-            checksum: "0d32f69bf83c431bd55db1b3b9b392b4fdd8e8400edb267c910904902452cc9b"
+            url: "https://github.com/admost/AMR-IOS-ADAPTER-LIFTOFF/releases/download/7.8.0/AMRAdapterVungle.xcframework.zip",
+            checksum: "93ffeec5f73396bff152570464b088ef41168704e6f2218a586439c604af7fd1"
         )
     ]
 )
