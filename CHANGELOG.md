@@ -3,6 +3,10 @@
 Changelog for AMRAdapterLiftoff. 
 VungleSDK-iOS [changelog](https://github.com/Vungle/VungleAdsSDK-SwiftPackageManager/releases)
 
+## [7.8.1] - 2026-12-22
+### Updated
+- Official release for VungleAds 7.8.1 (Swift Package Manager only; VungleAds 7.8.1 is not on CocoaPods)
+
 ## [7.8.0] - 2026-11-10
 ### Updated
 - Official release for VungleAds 7.8.0
